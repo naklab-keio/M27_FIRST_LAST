@@ -1,0 +1,51 @@
+%% =========================================================
+%%  修士論文テンプレート(Word版テンプレートをLaTeXに変換)
+%%  慶應義塾大学大学院 理工学研究科 開放環境科学専攻
+%%
+%%  ビルド: ./compile.sh(pLaTeX + dvipdfmx)
+%% =========================================================
+\documentclass[dvipdfmx,a4paper,11pt,openany]{jsbook}
+
+\usepackage{thesis}  % 体裁(thesis.sty)
+
+%% ---------- 表紙に入れる情報(ここを書き換える) ----------
+\newcommand{\thesisyear}{2026年度}
+\newcommand{\thesistitle}{生理心理学的アプローチによる\\ドライバの安心感の客観的推定手法の開発}
+\newcommand{\thesisauthor}{黒住茉由}
+\newcommand{\studentid}{82518017}
+\newcommand{\advisor}{指導教員\quad 教授\quad 中西美和}
+\newcommand{\submitdate}{2026年3月}
+\newcommand{\university}{慶應義塾大学大学院理工学研究科}
+\newcommand{\major}{開放環境科学専攻}
+
+\begin{document}
+
+\makecover
+
+%% ---------- 前付け(要旨・目次):ページ番号はローマ数字 ----------
+\frontmatter
+\input{src/abstract}
+\tableofcontents
+
+%% ---------- 本文:ページ番号はアラビア数字で1から ----------
+\mainmatter
+\input{src/01_introduction}
+\input{src/02_chapter2}
+\input{src/03_chapter3}
+\input{src/04_chapter4}
+\input{src/05_chapter5}
+
+%% ---------- 後付け ----------
+
+\chapter*{謝辞}
+\addcontentsline{toc}{chapter}{謝辞}
+
+ここに謝辞を書く。
+
+%% 参考文献(データは reference.bib、表示形式は thesis.bst)
+\clearpage
+\addcontentsline{toc}{chapter}{\bibname}
+\bibliographystyle{thesis}
+\bibliography{reference}
+
+\end{document}

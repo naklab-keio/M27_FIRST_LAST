@@ -1,0 +1,27 @@
+# compile.sh の出力
+build/
+/main.pdf
+
+# LaTeX の中間ファイル(エディタなどで直接ビルドした場合)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.xbb
+
+# OS・エディタ
+.DS_Store
+*.swp
+*~
+.vscode/

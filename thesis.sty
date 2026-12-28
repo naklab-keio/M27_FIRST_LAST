@@ -1,0 +1,65 @@
+%% =========================================================
+%%  修士論文の体裁(パッケージ・余白・見出し・表紙)
+%% =========================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{thesis}
+
+%% ---------- パッケージ ----------
+% 余白(Word版と同じ:上35mm、下・左・右30mm)
+\RequirePackage[truedimen,top=35mm,bottom=30mm,left=30mm,right=30mm]{geometry}
+\RequirePackage{graphicx}   % 図の挿入
+\RequirePackage{amsmath}    % 数式
+\RequirePackage[dvipdfmx,hidelinks]{hyperref} % 目次などのリンク・PDFのしおり
+\RequirePackage{pxjahyper}  % しおりの日本語の文字化け防止
+
+%% ---------- 見出しの体裁 ----------
+% 「第1章」ではなく「1」と表示する(Word版に合わせる)
+\renewcommand{\prechaptername}{}
+\renewcommand{\postchaptername}{}
+
+% 章見出しを「1　緒言」の形で左寄せ・太字にする
+\def\@makechapterhead#1{%
+  {\parindent\z@ \raggedright \normalfont
+   \Large\headfont
+   \ifnum\c@secnumdepth>\m@ne \thechapter\hspace{1zw}\fi
+   #1\par\nobreak
+   \vskip 2\baselineskip}}
+\def\@makeschapterhead#1{%
+  {\parindent\z@ \raggedright \normalfont
+   \Large\headfont
+   #1\par\nobreak
+   \vskip 2\baselineskip}}
+
+% 目次に小節(1.2.1など)まで表示する
+\setcounter{tocdepth}{2}
+
+% ページ番号はページ下の中央だけ(ヘッダーなし)
+\pagestyle{plain}
+
+%% ---------- 表紙(\makecover で出力。中身は info.tex) ----------
+\newcommand{\makecover}{%
+  \begin{titlepage}
+    \Large
+    \noindent 修士論文 \hfill \thesisyear
+
+    \vspace{30mm}
+    \begin{center}
+      {\huge \thesistitle \par}
+
+      \vspace{40mm}
+      {\LARGE \thesisauthor \par}
+      \vspace{3mm}
+      (学籍番号:\studentid)
+
+      \vspace{20mm}
+      \advisor
+
+      \vspace{20mm}
+      \submitdate
+
+      \vspace{15mm}
+      \university \\
+      \major
+    \end{center}
+  \end{titlepage}
+}
