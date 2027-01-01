@@ -26,7 +26,9 @@ TeX Live(MacTeX)の `latexmk`、`platex`、`pbibtex`、`dvipdfmx` が必要。�
     ├── 02_chapter2.tex       第2章
     ├── 03_chapter3.tex       第3章
     ├── 04_chapter4.tex       第4章
-    └── 05_chapter5.tex       第5章
+    ├── 05_chapter5.tex       第5章
+    ├── 06_chapter6.tex       第6章
+    └── 07_chapter7.tex       第7章
 ```
 
 ## 書き方

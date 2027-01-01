@@ -10,10 +10,10 @@
 
 %% ---------- 表紙に入れる情報(ここを書き換える) ----------
 \newcommand{\thesisyear}{2026年度}
-\newcommand{\thesistitle}{生理心理学的アプローチによる\\ドライバの安心感の客観的推定手法の開発}
-\newcommand{\thesisauthor}{黒住茉由}
-\newcommand{\studentid}{82518017}
-\newcommand{\advisor}{指導教員\quad 教授\quad 中西美和}
+\newcommand{\thesistitle}{化学プラントの生産的安全を評価するLLMエージェントシステムの開発：\\オペレータインタビューの自動実施・分析による先行指標の算出}
+\newcommand{\thesisauthor}{著者名}
+\newcommand{\studentid}{学籍番号}
+\newcommand{\advisor}{指導教員\quad 職位\quad 氏名}
 \newcommand{\submitdate}{2026年3月}
 \newcommand{\university}{慶應義塾大学大学院理工学研究科}
 \newcommand{\major}{開放環境科学専攻}
@@ -34,18 +34,29 @@
 \input{src/03_chapter3}
 \input{src/04_chapter4}
 \input{src/05_chapter5}
+\input{src/06_chapter6}
+\input{src/07_chapter7}
 
 %% ---------- 後付け ----------
 
+\chapter*{生成AIの利用に関する宣言}
+\addcontentsline{toc}{chapter}{生成AIの利用に関する宣言}
+% 使用したAIツール・モデル、使用目的、研究・執筆での使用範囲、
+% 生成内容の確認・検証方法、著者自身の責任を記載する。
+% 生成AIを利用していない場合も、その旨を記載する。
+
 \chapter*{謝辞}
 \addcontentsline{toc}{chapter}{謝辞}
-
-ここに謝辞を書く。
+% 謝辞を記載する。
 
 %% 参考文献(データは reference.bib、表示形式は thesis.bst)
 \clearpage
 \addcontentsline{toc}{chapter}{\bibname}
 \bibliographystyle{thesis}
 \bibliography{reference}
+
+\appendix
+\chapter{補遺}
+% インタビューや分析に用いたプロンプト、追加資料などを記載する。
 
 \end{document}
